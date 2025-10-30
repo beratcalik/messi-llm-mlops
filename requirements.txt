@@ -1,0 +1,8 @@
+mlflow
+faiss-cpu
+sentence-transformers
+transformers
+torch
+accelerate
+datasets
+scikit-learn
