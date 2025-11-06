@@ -1,0 +1,101 @@
+Folder PATH listing
+Volume serial number is 78D9-E1AB
+C:.
+|   .gitignore
+|   Jenkinsfile
+|   project_tree.txt
+|   README.md
+|   requirements.txt
+|   
++---artifacts
+|   +---eval
+|   |       classification_report.txt
+|   |       confusion_matrix.csv
+|   |       predictions.csv
+|   |       
+|   \---index
+|           corpus.jsonl
+|           embeddings.npy
+|           faiss.index
+|           
++---data
+|       seed_messi_qa.jsonl
+|       
++---mlruns
+|   +---.trash
+|   +---0
+|   |       meta.yaml
+|   |       
+|   +---279664570432660966
+|   |   |   meta.yaml
+|   |   |   
+|   |   +---599242d9c13f4c219ab1f128c108c5ae
+|   |   |   |   meta.yaml
+|   |   |   |   
+|   |   |   +---artifacts
+|   |   |   |       predictions.csv
+|   |   |   |       seed_messi_qa.jsonl
+|   |   |   |       
+|   |   |   +---metrics
+|   |   |   |       accuracy
+|   |   |   |       
+|   |   |   +---params
+|   |   |   |       n_items
+|   |   |   |       
+|   |   |   \---tags
+|   |   |           mlflow.runName
+|   |   |           mlflow.source.name
+|   |   |           mlflow.source.type
+|   |   |           mlflow.user
+|   |   |           mode
+|   |   |           project
+|   |   |           
+|   |   +---5db33f7b9e114542ab064b8f6584e5c3
+|   |   |   |   meta.yaml
+|   |   |   |   
+|   |   |   +---artifacts
+|   |   |   |       classification_report.txt
+|   |   |   |       confusion_matrix.csv
+|   |   |   |       predictions.csv
+|   |   |   |       seed_messi_qa.jsonl
+|   |   |   |       
+|   |   |   +---metrics
+|   |   |   |       accuracy
+|   |   |   |       eval_time_sec
+|   |   |   |       f1_score
+|   |   |   |       precision
+|   |   |   |       recall
+|   |   |   |       
+|   |   |   +---params
+|   |   |   |       n_items
+|   |   |   |       
+|   |   |   \---tags
+|   |   |           git.branch
+|   |   |           git.commit
+|   |   |           mlflow.runName
+|   |   |           mlflow.source.git.commit
+|   |   |           mlflow.source.name
+|   |   |           mlflow.source.type
+|   |   |           mlflow.user
+|   |   |           mode
+|   |   |           project
+|   |   |           
+|   |   \---tags
+|   |           mlflow.experimentKind
+|   |           
+|   \---models
++---src
+|   |   eval_qa.py
+|   |   rag_build_index.py
+|   |   rag_query.py
+|   |   sft_train.py
+|   |   utils_mlflow.py
+|   |   
+|   +---artifacts
+|   |   \---eval
+|   \---__pycache__
+|           utils_mlflow.cpython-311.pyc
+|           
+\---tests
+        test_smoke.py
+        
